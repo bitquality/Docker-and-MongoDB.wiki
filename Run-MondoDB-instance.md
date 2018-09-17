@@ -6,7 +6,7 @@ Go to your middleware project(IntelliJ) and run the below command:
 
 This will create a mongodb instance and keep it running,,
 
-To list the docker instance:
+To list the docker instance go to middleware project:
 
 `docker container ls`
 
